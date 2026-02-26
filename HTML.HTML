@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interactive Solar System</title>
+    <link rel="stylesheet" href="./CSS.CSS" />
+  </head>
+  <body>
+    <!-- Stars Background -->
+    <div id="stars-container"></div>
+    <!-- Solar System Container -->
+    <div class="solar-system">
+      <div class="sun"></div>
+      
+      <!-- Orbits and Planets -->
+      <!-- Mercury -->
+      <div class="orbit mercury-orbit">
+        <div class="planet mercury" data-planet="Mercury"></div>
+      </div>
+      <!-- Venus -->
+      <div class="orbit venus-orbit">
+        <div class="planet venus" data-planet="Venus"></div>
+      </div>
+      <!-- Earth -->
+      <div class="orbit earth-orbit">
+        <div class="planet earth" data-planet="Earth">
+            <div class="moon-orbit">
+                <div class="moon"></div>
+            </div>
+        </div>
+      </div>
+      <!-- Mars -->
+      <div class="orbit mars-orbit">
+        <div class="planet mars" data-planet="Mars"></div>
+      </div>
+      <!-- Jupiter -->
+      <div class="orbit jupiter-orbit">
+        <div class="planet jupiter" data-planet="Jupiter"></div>
+      </div>
+      <!-- Saturn -->
+      <div class="orbit saturn-orbit">
+        <div class="planet saturn" data-planet="Saturn">
+            <div class="saturn-ring"></div>
+        </div>
+      </div>
+      <!-- Uranus -->
+      <div class="orbit uranus-orbit">
+        <div class="planet uranus" data-planet="Uranus"></div>
+      </div>
+      <!-- Neptune -->
+      <div class="orbit neptune-orbit">
+        <div class="planet neptune" data-planet="Neptune"></div>
+      </div>
+    </div>
+    <!-- Info Panel (Hidden by default) -->
+    <div id="info-panel" class="info-panel hidden">
+      <button id="close-panel" class="close-btn">&times;</button>
+      <h2 id="planet-name">Planet Name</h2>
+      <p id="planet-description">Select a planet to learn more.</p>
+      <div class="planet-stats">
+        <div class="stat">
+            <span class="label">Distance from Sun:</span>
+            <span id="planet-distance" class="value">-</span>
+        </div>
+        <div class="stat">
+            <span class="label">Orbital Period:</span>
+            <span id="planet-period" class="value">-</span>
+        </div>
+        <div class="stat">
+            <span class="label">Diameter:</span>
+            <span id="planet-diameter" class="value">-</span>
+        </div>
+        <div class="stat">
+            <span class="label">Mass:</span>
+            <span id="planet-mass" class="value">-</span>
+        </div>
+        <div class="stat">
+            <span class="label">Moons:</span>
+            <span id="planet-moons" class="value">-</span>
+        </div>
+        <div class="stat">
+            <span class="label">Temperature:</span>
+            <span id="planet-temp" class="value">-</span>
+        </div>
+      </div>
+      <div class="planet-facts">
+        <h3>Interesting Facts</h3>
+        <ul id="planet-facts-list">
+            <li>-</li>
+            <li>-</li>
+            <li>-</li>
+            <li>-</li>
+        </ul>
+      </div>
+    </div>
+    
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
